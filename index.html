@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f4ef">
+  <title>Deutsch Karten · Nomen-Verb-Verbindungen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar"><a class="brand" href="#"><span class="brand-mark">D</span><span>Deutsch<span class="brand-light"> Karten</span></span></a><span class="topic"><i></i>Nomen-Verb-Verbindungen</span></header>
+    <section class="intro"><p class="eyebrow">PRÁCTICA DE ALEMÁN <span>·</span> NIVEL INTERMEDIO</p><h1>Aprende una frase<br class="desktop-break"> <em>a la vez.</em></h1><p class="subhead">Elige la traducción correcta y construye tu vocabulario, tarjeta a tarjeta.</p></section>
+    <section class="practice" aria-live="polite">
+      <div class="progress-row"><span id="progressText">LISTO PARA EMPEZAR</span><span id="scoreText">0 correctas</span></div>
+      <div class="progress-track"><div id="progressBar"></div></div>
+      <div id="welcome" class="welcome"><div class="stack-icon"><span>あ</span><span>A</span></div><h2>Tu próxima frase te espera.</h2><p>Practica con las 146 combinaciones de sustantivos y verbos de tu lista.</p><button id="startBtn" class="primary">Empezar práctica <span>→</span></button></div>
+      <div id="quiz" class="quiz hidden">
+        <div class="card-label"><span class="spark">✳</span> TRADUCE ESTA FRASE</div><div id="phrase" class="phrase"></div><div class="hint">Elige la traducción correcta</div>
+        <div id="options" class="options"></div><div id="feedback" class="feedback hidden"></div>
+        <button id="nextBtn" class="primary next hidden">Siguiente frase <span>→</span></button>
+      </div>
+      <div id="complete" class="welcome hidden"><div class="stack-icon done-icon">✓</div><h2>¡Mazo completado!</h2><p id="finalScore"></p><button id="restartBtn" class="primary">Volver a practicar <span>↻</span></button></div>
+    </section>
+    <footer><span>Un paso pequeño. Una frase nueva.</span><span class="footer-dot">✳</span><span>Hecho para aprender a tu ritmo.</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
+
