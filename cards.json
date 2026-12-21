@@ -1,0 +1,586 @@
+[
+  {
+    "de": "Abschied nehmen von",
+    "es": "despedirse de"
+  },
+  {
+    "de": "die Absicht haben",
+    "es": "tener la intención de"
+  },
+  {
+    "de": "eine Absprache treffen mit",
+    "es": "llegar a un acuerdo con"
+  },
+  {
+    "de": "eine Ahnung haben von",
+    "es": "tener una idea de"
+  },
+  {
+    "de": "eine Andeutung machen",
+    "es": "dar a entender algo"
+  },
+  {
+    "de": "Anerkennung finden bei/für",
+    "es": "encontrar reconocimiento en/por"
+  },
+  {
+    "de": "einen Anfang machen",
+    "es": "dar el primer paso"
+  },
+  {
+    "de": "eine Anforderung erfüllen",
+    "es": "cumplir un requisito"
+  },
+  {
+    "de": "ein Angebot machen",
+    "es": "hacer una oferta"
+  },
+  {
+    "de": "ein Angebot unterbreiten",
+    "es": "presentar una oferta"
+  },
+  {
+    "de": "etwas im Angebot haben",
+    "es": "tener algo en oferta"
+  },
+  {
+    "de": "etwas in Anspruch nehmen",
+    "es": "hacer uso de algo"
+  },
+  {
+    "de": "einen Antrag stellen auf",
+    "es": "presentar solicitud para"
+  },
+  {
+    "de": "eine Antwort geben",
+    "es": "dar una respuesta"
+  },
+  {
+    "de": "eine Anweisung geben",
+    "es": "dar una instrucción"
+  },
+  {
+    "de": "zur Anwendung kommen",
+    "es": "que se utilizan"
+  },
+  {
+    "de": "einen Auftrag erteilen",
+    "es": "encargar un encargo"
+  },
+  {
+    "de": "in Auftrag geben zu",
+    "es": "encargar"
+  },
+  {
+    "de": "aus den Augen verlieren",
+    "es": "perder de vista"
+  },
+  {
+    "de": "zum Ausdruck bringen",
+    "es": "expresar"
+  },
+  {
+    "de": "zum Ausdruck kommen",
+    "es": "se expresan"
+  },
+  {
+    "de": "Auskunft geben",
+    "es": "dar información"
+  },
+  {
+    "de": "eine Äußerung machen",
+    "es": "hacer una declaración"
+  },
+  {
+    "de": "Beachtung finden bei/für",
+    "es": "llamar la atención en/para"
+  },
+  {
+    "de": "Beachtung schenken",
+    "es": "prestar atención"
+  },
+  {
+    "de": "einen Beitrag leisten für/zu",
+    "es": "aportar algo a/para"
+  },
+  {
+    "de": "Berücksichtigung finden bei/wegen",
+    "es": "ser tenido en cuenta por/debido a"
+  },
+  {
+    "de": "Bescheid geben",
+    "es": "informar"
+  },
+  {
+    "de": "eine Bestellung aufgeben",
+    "es": "hacer un pedido"
+  },
+  {
+    "de": "in Betracht kommen",
+    "es": "entrar en consideración"
+  },
+  {
+    "de": "in Betracht ziehen",
+    "es": "tener en cuenta"
+  },
+  {
+    "de": "in Betrieb nehmen",
+    "es": "poner en funcionamiento"
+  },
+  {
+    "de": "Bezug nehmen auf",
+    "es": "poner en funcionamiento"
+  },
+  {
+    "de": "im Blick haben",
+    "es": "tener en cuenta"
+  },
+  {
+    "de": "die Daumen drücken für",
+    "es": "cruzar los dedos por"
+  },
+  {
+    "de": "zur Debatte stehen",
+    "es": "estar en el punto de mira"
+  },
+  {
+    "de": "eine Diskussion führen über/mit",
+    "es": "mantener una discusión sobre/con"
+  },
+  {
+    "de": "zur Diskussion stellen",
+    "es": "someter a debate"
+  },
+  {
+    "de": "unter Druck setzen",
+    "es": "ejercer presión"
+  },
+  {
+    "de": "einen Eindruck bekommen von",
+    "es": "tener una impresión de"
+  },
+  {
+    "de": "Eindruck machen auf",
+    "es": "causar impresión en"
+  },
+  {
+    "de": "Einfluss nehmen auf",
+    "es": "ejercer influencia sobre"
+  },
+  {
+    "de": "eine Entscheidung treffen",
+    "es": "tomar una decisión"
+  },
+  {
+    "de": "zur Entscheidung bringen",
+    "es": "llevar a una decisión"
+  },
+  {
+    "de": "zur Entscheidung stellen",
+    "es": "someter a decisión"
+  },
+  {
+    "de": "eine Erfahrung machen mit",
+    "es": "tener una experiencia con"
+  },
+  {
+    "de": "in Erfahrung bringen",
+    "es": "averiguar"
+  },
+  {
+    "de": "in Erfüllung gehen",
+    "es": "cumplirse"
+  },
+  {
+    "de": "eine Erklärung finden für",
+    "es": "encontrar una explicación para"
+  },
+  {
+    "de": "Ersatz leisten für",
+    "es": "sustituir a"
+  },
+  {
+    "de": "Feedback bekommen",
+    "es": "recibir comentarios"
+  },
+  {
+    "de": "Feedback geben",
+    "es": "retroalimentación"
+  },
+  {
+    "de": "einen Fehler beheben",
+    "es": "corregir un error"
+  },
+  {
+    "de": "zur Folge haben",
+    "es": "tener como consecuencia"
+  },
+  {
+    "de": "eine Forderung stellen",
+    "es": "plantear una exigencia"
+  },
+  {
+    "de": "eine Frage stellen",
+    "es": "hacer una pregunta"
+  },
+  {
+    "de": "eine Freude bereiten",
+    "es": "dar alegría"
+  },
+  {
+    "de": "ins Geschäft kommen mit",
+    "es": "entrar en negocios con"
+  },
+  {
+    "de": "ein Gespräch führen über/mit",
+    "es": "mantener una conversación sobre/con"
+  },
+  {
+    "de": "ins Gespräch bringen",
+    "es": "sacar a colación"
+  },
+  {
+    "de": "den Glauben verlieren",
+    "es": "perder la fe"
+  },
+  {
+    "de": "etwas im Griff haben",
+    "es": "tener algo bajo control"
+  },
+  {
+    "de": "etwas in den Griff bekommen",
+    "es": "tomar el control de algo"
+  },
+  {
+    "de": "auf den Grund gehen",
+    "es": "ir al fondo del asunto"
+  },
+  {
+    "de": "jemanden vor eine Heraus-forderung stellen",
+    "es": "plantear un reto a alguien"
+  },
+  {
+    "de": "Hilfe leisten",
+    "es": "prestar ayuda"
+  },
+  {
+    "de": "zu Hilfe nehmen",
+    "es": "recurrir a"
+  },
+  {
+    "de": "die Hoffnung aufgeben",
+    "es": "perder la esperanza"
+  },
+  {
+    "de": "sich Hoffnung machen",
+    "es": "tener esperanzas"
+  },
+  {
+    "de": "auf eine Idee kommen",
+    "es": "tener una idea"
+  },
+  {
+    "de": "infrage kommen",
+    "es": "entrar en consideración"
+  },
+  {
+    "de": "infrage stellen",
+    "es": "cuestionar"
+  },
+  {
+    "de": "Interesse wecken an/für",
+    "es": "despertar interés en/por"
+  },
+  {
+    "de": "Interesse zeigen an/für",
+    "es": "mostrar interés en/por"
+  },
+  {
+    "de": "in Kenntnis setzen von",
+    "es": "poner al corriente de"
+  },
+  {
+    "de": "zur Kenntnis nehmen",
+    "es": "tomar nota"
+  },
+  {
+    "de": "Kontakt aufnehmen mit",
+    "es": "ponerse en contacto con"
+  },
+  {
+    "de": "Klarheit gewinnen über",
+    "es": "aclararse sobre"
+  },
+  {
+    "de": "Kontakt halten",
+    "es": "mantenerse en contacto"
+  },
+  {
+    "de": "Kontakt knüpfen mit/zu",
+    "es": "establecer contacto con/a"
+  },
+  {
+    "de": "in Kontakt stehen mit",
+    "es": "estar en contacto con"
+  },
+  {
+    "de": "in Kontakt treten mit",
+    "es": "ponerse en contacto con"
+  },
+  {
+    "de": "die Kosten tragen für",
+    "es": "asumir los costes de"
+  },
+  {
+    "de": "die Kosten übernehmen für",
+    "es": "hacerse cargo de los costes de"
+  },
+  {
+    "de": "in Kraft treten",
+    "es": "entrar en vigor"
+  },
+  {
+    "de": "Krieg führen gegen/mit/wegen",
+    "es": "llevar a cabo una guerra contra/con/por"
+  },
+  {
+    "de": "Kritik üben an/für",
+    "es": "criticar a/por"
+  },
+  {
+    "de": "den Kürzeren ziehen",
+    "es": "salir perdiendo"
+  },
+  {
+    "de": "jemanden auf dem Laufenden halten",
+    "es": "mantener a alguien al corriente"
+  },
+  {
+    "de": "auf dem Laufenden sein",
+    "es": "estar al corriente"
+  },
+  {
+    "de": "der Meinung sein",
+    "es": "estar de la opinión de"
+  },
+  {
+    "de": "in Ordnung bringen",
+    "es": "poner en orden"
+  },
+  {
+    "de": "ein Profil anlegen",
+    "es": "crear un perfil"
+  },
+  {
+    "de": "eine Prüfung bestehen",
+    "es": "superar un examen"
+  },
+  {
+    "de": "durch eine Prüfung fallen",
+    "es": "suspender un examen"
+  },
+  {
+    "de": "eine Qualifikation mitbringen",
+    "es": "contar con una cualificación"
+  },
+  {
+    "de": "einen Rat geben",
+    "es": "dar un consejo"
+  },
+  {
+    "de": "Rechenschaft ablegen über",
+    "es": "rendir cuentas de"
+  },
+  {
+    "de": "zur Rechenschaft ziehen für",
+    "es": "pedir cuentas por"
+  },
+  {
+    "de": "in Rechnung stellen",
+    "es": "tener en cuenta"
+  },
+  {
+    "de": "eine Rede halten über",
+    "es": "pronunciar un discurso sobre"
+  },
+  {
+    "de": "in eine Reihenfolge bringen",
+    "es": "ordenar"
+  },
+  {
+    "de": "den Respekt verlieren vor",
+    "es": "perder el respeto hacia"
+  },
+  {
+    "de": "Rückmeldung geben",
+    "es": "dar una respuesta"
+  },
+  {
+    "de": "Rücksicht nehmen auf",
+    "es": "tener en cuenta"
+  },
+  {
+    "de": "die Ruhe bewahren",
+    "es": "mantener la calma"
+  },
+  {
+    "de": "Schluss machen mit",
+    "es": "romper con"
+  },
+  {
+    "de": "zur Sprache bringen",
+    "es": "sacar a colación"
+  },
+  {
+    "de": "Stellung nehmen zu",
+    "es": "tomar posición sobre"
+  },
+  {
+    "de": "unter Strafe stehen",
+    "es": "estar sujeto a sanciones"
+  },
+  {
+    "de": "unter Strafe stellen",
+    "es": "castigar"
+  },
+  {
+    "de": "in Streik treten",
+    "es": "declarar una huelga"
+  },
+  {
+    "de": "Stress haben mit",
+    "es": "tener estrés con"
+  },
+  {
+    "de": "unter Stress stehen",
+    "es": "estar bajo presión"
+  },
+  {
+    "de": "eine Tätigkeit ausüben",
+    "es": "ejercer una actividad"
+  },
+  {
+    "de": "im Trend liegen",
+    "es": "estar de moda"
+  },
+  {
+    "de": "einen Überblick bekommen",
+    "es": "tener una visión general"
+  },
+  {
+    "de": "einen Überblick geben",
+    "es": "ofrecer una visión general"
+  },
+  {
+    "de": "einen Unterschied machen",
+    "es": "marcar la diferencia"
+  },
+  {
+    "de": "eine Verabredung treffen",
+    "es": "concertar una cita"
+  },
+  {
+    "de": "die Verantwortung übernehmen für",
+    "es": "asumir la responsabilidad de"
+  },
+  {
+    "de": "sich in Verbindung setzen mit",
+    "es": "ponerse en contacto con"
+  },
+  {
+    "de": "eine Vereinbarung treffen zu",
+    "es": "llegar a un acuerdo sobre"
+  },
+  {
+    "de": "zur Verfügung stehen",
+    "es": "estar a disposición"
+  },
+  {
+    "de": "zur Verfügung stellen",
+    "es": "poner a disposición"
+  },
+  {
+    "de": "in Verhandlungen stehen",
+    "es": "estar en negociaciones"
+  },
+  {
+    "de": "in Verhandlungen treten",
+    "es": "entrar en negociaciones"
+  },
+  {
+    "de": "ein Versprechen geben",
+    "es": "hacer una promesa"
+  },
+  {
+    "de": "einen Vertrag abschließen mit",
+    "es": "firmar un contrato con"
+  },
+  {
+    "de": "Vertrauen herstellen",
+    "es": "generar confianza"
+  },
+  {
+    "de": "Vorbereitungen treffen",
+    "es": "hacer los preparativos"
+  },
+  {
+    "de": "im Vordergrund stehen",
+    "es": "estar en primer plano"
+  },
+  {
+    "de": "einen Vorschlag machen",
+    "es": "hacer una propuesta"
+  },
+  {
+    "de": "einen Vorschlag unterbreiten",
+    "es": "presentar una propuesta"
+  },
+  {
+    "de": "Vorsorge treffen für",
+    "es": "tomar medidas preventivas para"
+  },
+  {
+    "de": "eine Wahl treffen",
+    "es": "tomar una decisión"
+  },
+  {
+    "de": "im Wettbewerb stehen mit",
+    "es": "estar en competencia con"
+  },
+  {
+    "de": "Wert legen auf",
+    "es": "dar importancia a"
+  },
+  {
+    "de": "Wertschätzung genießen",
+    "es": "gozar de reconocimiento"
+  },
+  {
+    "de": "Widerstand leisten gegen",
+    "es": "oponerse a"
+  },
+  {
+    "de": "Wirkung zeigen",
+    "es": "tener efecto"
+  },
+  {
+    "de": "das Wort ergreifen",
+    "es": "tomar la palabra"
+  },
+  {
+    "de": "ein Ziel setzen",
+    "es": "fijarse un objetivo"
+  },
+  {
+    "de": "ein Ziel verfolgen",
+    "es": "perseguir un objetivo"
+  },
+  {
+    "de": "eine Zusage erhalten",
+    "es": "recibir compromiso"
+  },
+  {
+    "de": "im Zusammenhang stehen mit",
+    "es": "estar relacionado con"
+  }
+]
